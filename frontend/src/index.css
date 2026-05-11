@@ -1,0 +1,150 @@
+:root {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  line-height: 1.5;
+  color: #0f1419;
+  background: #f4f6f8;
+  --card: #fff;
+  --border: #dbe2ea;
+  --accent: #2563eb;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+.app-shell {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 1.5rem 1rem 3rem;
+}
+nav.top {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+nav.top a {
+  color: #334;
+}
+nav.top a.active {
+  color: var(--accent);
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+h1 {
+  font-size: 1.4rem;
+  margin: 0 0 0.5rem 0;
+}
+h2 {
+  font-size: 1.1rem;
+  margin: 0 0 0.75rem 0;
+}
+button {
+  cursor: pointer;
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 0.9rem;
+  font-weight: 600;
+  font: inherit;
+}
+button.secondary,
+button.danger {
+  background: #e5e7eb;
+  color: #111;
+}
+button.danger {
+  background: #fee2e2;
+  color: #991b1b;
+}
+input,
+textarea,
+select {
+  width: 100%;
+  max-width: 100%;
+  padding: 0.5rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font: inherit;
+  margin-top: 0.35rem;
+}
+textarea {
+  min-height: 3rem;
+  resize: vertical;
+}
+.muted {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+.hits {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.hits li {
+  margin-bottom: 0.9rem;
+  border-left: 3px solid var(--accent);
+  padding-left: 0.6rem;
+}
+.hits .score {
+  display: inline-block;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 0.8rem;
+  padding: 0.1rem 0.4rem;
+  border-radius: 4px;
+  margin-bottom: 0.35rem;
+}
+.doc-list {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.doc-list th,
+.doc-list td {
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+  padding: 0.45rem 0.35rem;
+  vertical-align: top;
+}
+.badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  padding: 0.1rem 0.35rem;
+  border-radius: 4px;
+  background: #e2e8f0;
+}
+.badge.ok {
+  background: #d1fae5;
+  color: #047857;
+}
+.badge.pend {
+  background: #fef3c7;
+  color: #b45309;
+}
+.badge.fail {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+.row {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  align-items: center;
+  margin: 0.4rem 0;
+}

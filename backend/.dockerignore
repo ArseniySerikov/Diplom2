@@ -1,0 +1,11 @@
+.venv/
+.venv*/
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+alembic/__pycache__/
+data/
+.env
+.git
+node_modules/
